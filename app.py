@@ -38,7 +38,7 @@ st.set_page_config(
 )
 
 st.title("⚽ Футбольный AI Ассистент")
-st.caption("Чат-бот на базе Google Gemini с доступом к Google Search.")
+st.caption("Персонально для Немковича Влада!")
 
 # Инструкция для Gemini, гарантирующая вертикальный список Markdown
 SYSTEM_INSTRUCTION_MD = (
